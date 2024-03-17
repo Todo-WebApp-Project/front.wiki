@@ -2,6 +2,30 @@
 
 ## Project Overview
 ### 1. Team Member
+<table>
+	<thead>
+    		<td colspan="4">BackEnd</td>
+		<td colspan="1">FrontEnd</td>
+	</thead>
+	<tbody>
+  	<tr>
+    		<td>김다은</td>
+		<td>김민정</td>
+		<td>김홍주</td>
+		<td>조윤상</td>
+		<td>박재민</td>
+  	</tr>
+   	<tr>
+    		<td><a href="https://github.com/fdaksjfj">@woody432</a></td>
+		<td><a href="https://github.com/Mingguriguri">@Mingguriguri</a></td>
+		<td><a href="https://github.com/zaqquum">@zaqquum</a></td>
+		<td><a href="https://github.com/fdaksjf">@fdaksjf</a></td>
+		<td><a href="https://github.com/jamminP">@jamminP</a></td>
+		
+  	</tr>
+</tbody>
+</table>
+
 
 ### 2. Project Purpose
 
