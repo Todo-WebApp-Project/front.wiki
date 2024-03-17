@@ -3,11 +3,11 @@
 ## Project Overview
 ### 1. Team Member
 
-2. Project Purpose
+### 2. Project Purpose
 
-3. Key Features
+### 3. Key Features
 
-4. Key elements of the user interface
+### 4. Key elements of the user interface
 
 
 ## Technical stack
