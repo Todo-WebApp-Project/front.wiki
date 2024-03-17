@@ -43,9 +43,9 @@
 </div>
 
 ## Components and Page Structure
-1. Components 
+### 1. Components 
 
-2. Page Structure
+### 2. Page Structure
 
 ## Contribution
 100%
