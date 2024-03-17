@@ -62,11 +62,11 @@ The goal of this project is to maximize the efficiency of managing individual sc
 
 ## Components and Page Structure
 ### 1. Components 
-src >> RandingPage.jsx
-nav >> navigator.jsx
-settings >> Settings.jsx
-community >> Challenge.jsx, Community.jsx
-home >> AddEvent.jsx, Calender.jsx, EditEventSidebar.jsx, Main.jsx, Today.jsx, upcomming.jsx
+1. src >> RandingPage.jsx
+2. nav >> navigator.jsx
+3. settings >> Settings.jsx
+4. community >> Challenge.jsx, Community.jsx
+5. home >> AddEvent.jsx, Calender.jsx, EditEventSidebar.jsx, Main.jsx, Today.jsx, upcomming.jsx
 
 ### 2. Page Structure
 - RandingPage - LoginPage - home - Upcoming <br>
