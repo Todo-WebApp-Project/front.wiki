@@ -21,7 +21,7 @@
 <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black">
 <img src="https://img.shields.io/badge/Figma-F24E1E?&style=for-the-badge&logo=figma&logoColor=black"/>
 <img src="https://img.shields.io/badge/CSS3-1572B6?&style=for-the-badge&logo=css3&logoColor=black"/>
-<img src="https://img.shields.io/badge/Font#20Awesome-528DD7?&style=for-the-badge&logo=fontawesome&logoColor=black"/>
+<img src="https://img.shields.io/badge/Font%20Awesome-528DD7?&style=for-the-badge&logo=Font%Awesome&logoColor=black"/>
 </div>
 ## Components and Page Structure
 1. Components 
