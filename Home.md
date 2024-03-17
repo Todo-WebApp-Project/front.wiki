@@ -21,7 +21,6 @@
 		<td><a href="https://github.com/zaqquum">@zaqquum</a></td>
 		<td><a href="https://github.com/fdaksjf">@fdaksjf</a></td>
 		<td><a href="https://github.com/jamminP">@jamminP</a></td>
-		
   	</tr>
 </tbody>
 </table>
