@@ -11,13 +11,16 @@
 
 
 ## Technical stack
-1. Framework
-   <img src="https://img.shields.io/badge/react-61DAFB?style=for-the-badge&logo=react&logoColor=black">
+1. Framework: React
 2. CSS: Pure CSS
 3. Font: Monstrant
 4. Design: figma
 5. Icon: fontawesome 
-https://fontawesome.com/
+
+<div>
+<img src="https://img.shields.io/badge/react-61DAFB?style=for-the-badge&logo=react&logoColor=black">
+<img src="https://img.shields.io/badge/figma-#F24E1E?style=for-the-badge&logo=react&logoColor=black">
+</div>
 
 ## Components and Page Structure
 1. Components 
