@@ -18,8 +18,8 @@
 5. Icon: fontawesome 
 
 <div>
-<img src="https://img.shields.io/badge/react-61DAFB?style=for-the-badge&logo=react&logoColor=black">
-<img src="https://img.shields.io/badge/figma-#F24E1E?&style=for-the-badge&logo=figma&logoColor=black"/>
+<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black">
+<img src="https://img.shields.io/badge/Figma-#F24E1E?&style=for-the-badge&logo=figma&logoColor=black"/>
 </div>
 ## Components and Page Structure
 1. Components 
