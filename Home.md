@@ -1,7 +1,7 @@
 # TO-DO WebSite Project (Mingle)
 
 ## Project Overview
-1. Team Member
+### 1. Team Member
 
 2. Project Purpose
 
