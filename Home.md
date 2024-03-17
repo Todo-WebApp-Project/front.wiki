@@ -64,11 +64,11 @@ The goal of this project is to maximize the efficiency of managing individual sc
 ### 1. Components 
 
 ### 2. Page Structure
-- RandingPage - LoginPage - home - Upcoming
-				 - Today
-				 - Calender
-				 - Challenge
-				 - Community
+- RandingPage - LoginPage - home - Upcoming <br>
+				 - Today <br>
+				 - Calender <br>
+				 - Challenge <br>
+				 - Community <br>
 				 - Settings
 ## Contribution
 100%
