@@ -1,2 +1,3 @@
 # TO-DO WebSite Project 
-Mingle
+
+project Name: Mingle
